@@ -65,7 +65,7 @@ Im glad I chose to do this *ambitious* project, it really help me with the basic
 
 
 ## Research resources
-- [Wing](https://www.youtube.com/watch?v=l9BFltTrZ4A)![Uploading Screenshot 2026-10-29 195108.png…]()
+- [Wing](https://www.youtube.com/watch?v=l9BFltTrZ4A)
 
 - [Wing shape](https://www.quora.com/What-is-the-most-efficient-wing-shape-in-aircraft-Which-wing-type-generates-the-most-lift)
 - [What is cloud seeding?](https://www.dri.edu/cloud-seeding-program/what-is-cloud-seeding/)
